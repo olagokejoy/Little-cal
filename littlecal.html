@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little cal</title>
+    <link rel="stylesheet" href="littlecal.css">
+</head>
+
+<body>
+  <div class="contain">
+      <h1>Little Cal</h1>
+
+    <div class="hold">
+        <input type="number" id="num1">
+        <input type="number" id="num2">
+        <button onclick="add()">+</button>
+        <button onclick="multiply()">*</button>
+        <button onclick="divide()">/</button>
+        <button onclick="subtract()">-</button>
+
+        <h2 id="result"></h2>
+  </div>
+
+</body>
+
+</html>
+<script>
+
+    function add() {
+        let num1 = Number(document.getElementById("num1").value);
+        let num2 = Number(document.getElementById("num2").value);
+
+        document.getElementById("result").innerHTML = num1 + num2;
+    }
+
+    function multiply() {
+        let num1 = Number(document.getElementById("num1").value);
+        let num2 = Number(document.getElementById("num2").value);
+
+        document.getElementById("result").innerHTML = num1 * num2;
+    }
+
+
+    function divide() {
+        let num1 = Number(document.getElementById("num1").value);
+        let num2 = Number(document.getElementById("num2").value);
+
+        document.getElementById("result").innerHTML = num1 / num2;
+    }
+
+    function subtract() {
+        let num1 = Number(document.getElementById("num1").value);
+        let num2 = Number(document.getElementById("num2").value);
+
+        document.getElementById("result").innerHTML = num1 - num2;
+    }
+
+
+</script>
